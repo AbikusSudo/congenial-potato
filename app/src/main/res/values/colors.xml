@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Yanbiku Colors -->
+    <color name="dark_bg">#000000</color>
+    <color name="card_bg">#0A0A0A</color>
+    <color name="neon_blue">#0094FF</color>
+    <color name="neon_green">#004A80</color>
+    <color name="neon_red">#0094FF</color>
+    <color name="neon_purple">#004A80</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#88CCFF</color>
+    <color name="white">#FFFFFF</color>
+</resources>

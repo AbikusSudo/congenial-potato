@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.BurrowVPN" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neon_blue</item>
+        <item name="colorPrimaryVariant">@color/neon_purple</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="android:windowBackground">@color/dark_bg</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+        <item name="android:navigationBarColor">@color/dark_bg</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.BurrowVPN</item>
+    </style>
+    <style name="ThemeOverlay.BurrowVPN" parent="">
+        <item name="colorControlNormal">@color/neon_blue</item>
+        <item name="colorControlActivated">@color/neon_green</item>
+    </style>
+</resources>

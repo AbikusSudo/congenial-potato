@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_bg">#0A0A0A</color>
+    <color name="dark_bg">#000000</color>
+    <color name="neon_blue">#0094FF</color>
+    <color name="neon_green">#004A80</color>
+    <color name="neon_purple">#004A80</color>
+    <color name="neon_red">#0094FF</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#88CCFF</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Burrow Nexus</string>
+    <string name="clear_logs">Очистить логи</string>
+    <string name="connect">Подключить</string>
+    <string name="disconnect">Отключить</string>
+    <string name="engine_telemost">Яндекс.Телемост</string>
+    <string name="engine_vk">VK Calls</string>
+    <string name="home">Главная</string>
+    <string name="link_hint">Ссылка или хеш</string>
+    <string name="logs">Логи</string>
+    <string name="port_title">Локальный порт</string>
+    <string name="save">Сохранить</string>
+    <string name="settings">Настройки</string>
+    <string name="status_connecting">Подключение...</string>
+    <string name="status_off">Отключён</string>
+    <string name="status_on">Активен</string>
+    <string name="upstream_hint">Upstream (сервер:порт)</string>
+    <string name="workers_title">Потоков</string>
+    <style name="Theme.BurrowVPN" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/neon_blue</item>
+        <item name="colorPrimaryVariant">@color/neon_purple</item>
+        <item name="colorOnPrimary">@color/text_primary</item>
+        <item name="android:windowBackground">@color/dark_bg</item>
+        <item name="android:statusBarColor">@color/dark_bg</item>
+        <item name="android:navigationBarColor">@color/dark_bg</item>
+        <item name="materialThemeOverlay">@style/ThemeOverlay.BurrowVPN</item>
+    </style>
+    <style name="ThemeOverlay.BurrowVPN" parent="">
+        <item name="colorControlNormal">@color/neon_blue</item>
+        <item name="colorControlActivated">@color/neon_green</item>
+    </style>
+</resources>

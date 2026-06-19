@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Burrow Nexus</string>
+    <string name="home">Главная</string>
+    <string name="logs">Логи</string>
+    <string name="settings">Настройки</string>
+    <string name="engine_vk">VK Calls</string>
+    <string name="engine_telemost">Яндекс.Телемост</string>
+    <string name="link_hint">Ссылка или хеш</string>
+    <string name="upstream_hint">Upstream (сервер:порт)</string>
+    <string name="connect">Подключить</string>
+    <string name="disconnect">Отключить</string>
+    <string name="status_off">Отключён</string>
+    <string name="status_on">Активен</string>
+    <string name="status_connecting">Подключение...</string>
+    <string name="port_title">Локальный порт</string>
+    <string name="workers_title">Потоков</string>
+    <string name="save">Сохранить</string>
+    <string name="clear_logs">Очистить логи</string>
+</resources>

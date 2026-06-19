@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "org.burrow.vpn.app-mergeDebugResources-48:/layout/fragment_logs.xml",
+        "source": "org.burrow.vpn.app-main-51:/layout/fragment_logs.xml"
+    },
+    {
+        "merged": "org.burrow.vpn.app-mergeDebugResources-48:/layout/fragment_home.xml",
+        "source": "org.burrow.vpn.app-main-51:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "org.burrow.vpn.app-mergeDebugResources-48:/layout/activity_main.xml",
+        "source": "org.burrow.vpn.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "org.burrow.vpn.app-mergeDebugResources-48:/layout/item_log.xml",
+        "source": "org.burrow.vpn.app-main-51:/layout/item_log.xml"
+    },
+    {
+        "merged": "org.burrow.vpn.app-mergeDebugResources-48:/layout/fragment_settings.xml",
+        "source": "org.burrow.vpn.app-main-51:/layout/fragment_settings.xml"
+    }
+]
